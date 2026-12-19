@@ -1,6 +1,6 @@
 ---
 name: sigmaos-superset-maintenance
-description: Maintain SigmaOS-superset (sigmaos): Apache Superset BI service manager.
+description: "Maintain SigmaOS-superset (sigmaos): Apache Superset BI service manager."
 ---
 
 # SigmaOS-superset Maintenance & Parity Skill

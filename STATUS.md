@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  superset_service
+- Provides:  `superset_service`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
